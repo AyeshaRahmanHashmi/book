@@ -17,30 +17,34 @@ roll_number: "242201006"
 class: "BSCS 5A"
 course: "Mobile App Development"
 lab: "Open-Ended Lab"
+```
 
-https://img.shields.io/badge/STATUS-Working-2EA043?style=for-the-badge&labelColor=000000
-https://img.shields.io/badge/PLATFORM-Android-FFD700?style=for-the-badge&labelColor=000000
-https://img.shields.io/badge/STORAGE-SQLite-FF6B6B?style=for-the-badge&labelColor=000000
+<br>
 
+![Status](https://img.shields.io/badge/STATUS-Working-2EA043?style=for-the-badge&labelColor=000000)
+![Platform](https://img.shields.io/badge/PLATFORM-Android-FFD700?style=for-the-badge&labelColor=000000)
+![Offline](https://img.shields.io/badge/STORAGE-SQLite-FF6B6B?style=for-the-badge&labelColor=000000)
+<br>
 
-📖 About
-Keeping track of the books you have read — or plan to read — is easy to forget. Mini Project Book solves this on the phone itself: you add a book with its title, author and status, the app stores everything in a local SQLite database, and a RecyclerView displays your collection in a scrollable list. You can mark books as read, edit them, or delete them — all offline, with no account or internet needed.
+### 📖 About
+Keeping track of the books you have read — or plan to read — is easy to forget. Mini Project **Book** solves this on the phone itself: you add a book with its title, author and status, the app stores everything in a local SQLite database, and a RecyclerView displays your collection in a scrollable list. You can mark books as read, edit them, or delete them — all offline, with no account or internet needed.
 
 All data stays on the device, so your reading list is private and always available.
 
+<br>
 
-⚙️ Tech Stack
+### ⚙️ Tech Stack
 
-https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00FF9C
-https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=00FF9C
-https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=00FF9C
-https://img.shields.io/badge/Gradle-000000?style=for-the-badge&logo=gradle&logoColor=00FF9C
-https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF9C
-https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF9C
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00FF9C)
+![Android](https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=00FF9C)
+![Sqlite](https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=00FF9C)
+![Gradle](https://img.shields.io/badge/Gradle-000000?style=for-the-badge&logo=gradle&logoColor=00FF9C)
 
+<br>
 
-✨ Features
-bash
+### ✨ Features
+
+```bash
 $ cat features.txt
 -  Add a book: title, author, and reading status
 -  RecyclerView list showing all saved books
@@ -50,9 +54,12 @@ $ cat features.txt
 -  Empty-state message when no books are added yet
 -  Data survives app restarts and phone reboots
 -  No internet permission required — fully offline
+```
+<br>
 
-🗂️ Project Structure
-bash
+### 🗂️ Project Structure
+
+```bash
 MiniProjectBook/
 ├── app/
 │   ├── build.gradle                  # Module config + RecyclerView / AppCompat dependencies
@@ -71,47 +78,58 @@ MiniProjectBook/
 ├── build.gradle                      # Project-level Gradle config
 ├── settings.gradle
 └── README.md
+```
 
-📋 Prerequisites
-Requirement	Details
-Android Studio	Latest stable version (Hedgehog or newer recommended)
-JDK	JDK 17 (bundled with recent Android Studio)
-Android SDK	API 24 or higher
-Git	To clone the repository
-Device	Physical Android phone with USB debugging or an Android emulator (API 24+)
+<br>
 
-📦 Dependencies
-gradle
+### 📋 Prerequisites
+| Requirement | Details |
+| Android Studio | Latest stable version 
+| JDK | JDK 17 
+| Android SDK | API 24 or higher
+| Git | To clone the repository
+| Device | Physical Android phone with USB debugging or an Android emulator (API 24+)
+
+<br>
+
+### 📦 Dependencies
+```gradle
 dependencies {
     implementation "androidx.appcompat:appcompat:<version>"
     implementation "androidx.recyclerview:recyclerview:<version>"
     implementation "com.google.android.material:material:<version>"
 }
+```
+<br>
 
-🚀 Installation and Running
-bash
+### 🚀 Installation and Running
+
+```bash
 # 1. Clone the repo
 git clone https://github.com/AyeshaRahmanHashmi/MiniProjectBook.git
 
 # 2. Move into the folder
 cd MiniProjectBook
-Open Android Studio and choose File → Open, then select the cloned MiniProjectBook folder.
+```
+1. Open Android Studio and choose File → Open, then select the cloned MiniProjectBook folder.
 
-Wait for Gradle sync to finish.
+2. Wait for Gradle sync to finish.
 
-Connect a phone with USB debugging enabled, or start an emulator from Device Manager.
+3. Connect a phone with USB debugging enabled, or start an emulator from Device Manager.
 
-Press Run ▶ to build and install the app.
+4. Press Run ▶ to build and install the app.
 
-On the phone, open Mini Project Book, tap Add Book, enter the title and author, and save. The book appears in the RecyclerView list.
+5. On the phone, open Mini Project Book, tap Add Book, enter the title and author, and save. The book appears in the RecyclerView list.
 
-Run from the zipped project: extract MiniProjectBook.zip, then follow steps 1 to 5 above starting from File → Open.
+6. Run from the zipped project: extract MiniProjectBook.zip, then follow steps 1 to 5 above starting from File → Open.
 
-Install the APK directly (optional): copy app-debug.apk to the phone, allow installs from unknown sources and open it.
+7. Install the APK directly (optional): copy app-debug.apk to the phone, allow installs from unknown sources and open it.
 
+<br>
 
-🔄 How It Works
-text
+### 🔄 How It Works
+
+```text
 User taps "Add Book"
    │
    ▼
@@ -128,28 +146,24 @@ BookAdapter binds rows  →  RecyclerView displays books
    │
    ▼
 Tap a book  →  toggle Read/Unread  →  SQLite UPDATE  →  list refreshes
+```
+<br>
 
-🧪 Test Results
-#	Test action	Expected	Result
-1	Add a new book	Appears in RecyclerView list	Appears in list
-2	Mark book as Read	Status changes to Read	Status updated
-3	Edit book title	Updated title shown	Title updated
-4	Delete a book	Removed from list	Removed
-5	Close and reopen app	Books still present	Data persisted
-6	Open app with no books	Empty-state message shown	Message shown
 
-⚠️ Limitations
+### ⚠️ Limitations
 The app stores data only on the local device, so there is no cloud backup or sync across devices. There is no search or filter yet, and the list is not sorted automatically. Covers or ISBNs are not supported.
 
+<br>
 
-🔮 Next Quests
-□ Search and filter books by title, author or status
-□ Sort options (recently added, title, author)
-□ Book cover image support
-□ Reading statistics and progress tracking
-□ Cloud backup / sync
+### 🔮 Next Quests
+- [ ] Search and filter books by title, author or status
+- [ ] Sort options (recently added, title, author)
+- [ ] Book cover image support
+- [ ] Reading statistics and progress tracking
+- [ ] Cloud backup / sync
+<br>
 
-💌 Let's Connect
+### 💌 Let's Connect
 Found a bug or have an idea? Feel free to open an issue or reach out.
 
 <div align="center">
@@ -158,7 +172,3 @@ Found a bug or have an idea? Feel free to open an issue or reach out.
 <a href="mailto:ayesha.rahman.hashmi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="45"/></a>
 
 </div>
-<div align="center">
-https://komarev.com/ghpvc/?username=AyeshaRahmanHashmi&color=00ff9c&style=flat-square&label=Profile+Views
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:0f0f0f&height=100&section=footer" width="100%"/></div> ```
